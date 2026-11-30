@@ -1,8 +1,8 @@
 const PROFILE_LIMIT_DEFAULTS = Object.freeze({
   minAge: 18,
-  maxAge: 35,
-  maxDistance: 50,
-  minPhotoCount: 3
+  maxAge: 45,
+  maxDistance: 20,
+  minPhotoCount: 2
 });
 
 const normalizeBioFilterText = (value) => String(value || '')

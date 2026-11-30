@@ -823,7 +823,7 @@ class Swiper {
         this.cycle = null;
         if (this.isRunning) {
           this.setProgress(SWIPE_PHASES.cooldown);
-          this.scheduleRun(generateRandomNumber(3000, 4000));
+          this.scheduleRun(generateRandomNumber(3000, 8000));
         }
       });
   };
